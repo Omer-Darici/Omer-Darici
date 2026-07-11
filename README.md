@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ömer Darıcı</h1>
+<h1 align="center">Hi 👋, I'm Ömer</h1>
 <h3 align="center">A passionate Full Stack Developer, Embedded Systems & Cybersecurity enthusiast from Turkey 🇹🇷 | High school student building real-world projects</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=omer-darici&label=Profile%20views&color=0e75b6&style=flat" alt="omer-darici" /> </p>
