@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=omer-darici&label=Profile%20views&color=0e75b6&style=flat" alt="omer-darici" /> </p>
 
-- 🔭 I'm currently working on **an Autonomous Vehicle and an E-Commerce Website**
+- 🔭 I'm currently working on **an Autonomous Vehicle**
 - 🌱 I'm currently learning **PHP, Penetration Testing & PyTorch**
 - 🎯 I'm aiming to specialize in **AI & Data Engineering**
 - 👨‍💻 All of my projects are available at [https://github.com/Omer-Darici](https://github.com/Omer-Darici)
